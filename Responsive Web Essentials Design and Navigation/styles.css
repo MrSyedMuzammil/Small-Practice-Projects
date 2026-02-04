@@ -1,0 +1,95 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Playwrite NZ Basic", sans-serif;
+  background-color: rgb(11, 11, 11);
+  height: 100dvh;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.nav-svg {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.header {
+  background-color: rgb(234, 215, 174);
+  display: flex;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.logo {
+  color: rgb(161, 19, 19);
+  font-weight: bold;
+  margin: 0.5rem;
+  letter-spacing: 0.1rem;
+}
+
+.open {
+  margin: 0.5rem;
+  cursor: pointer;
+  height: 2rem;
+  width: 2rem;
+}
+
+.nav {
+  visibility: hidden;
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100dvh;
+  background-color: blanchedalmond;
+  opacity: 95%;
+  width: 100%;
+}
+
+.exit {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  cursor: pointer;
+  height: 2rem;
+  width: 2rem;
+}
+
+nav .nav-item {
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+nav .nav-item:first-child {
+  margin-top: 3rem;
+}
+
+li a {
+  color: black;
+  padding: 0.5rem 1rem;
+  width: 100%;
+}
+
+li a:hover,
+li a:focus {
+  background-color: rgba(255, 0, 247, 0.523);
+}
+
+.active a,
+.active a:hover,
+.active a:focus {
+  background-color: rgba(0, 255, 213, 0.523);
+  color: rgb(242, 64, 33);
+}
