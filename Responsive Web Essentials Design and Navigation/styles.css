@@ -46,7 +46,7 @@ li {
 }
 
 .nav {
-  visibility: hidden;
+  display: none;
   position: fixed;
   top: 0;
   right: 0;
@@ -92,4 +92,19 @@ li a:focus {
 .active a:focus {
   background-color: rgba(0, 255, 213, 0.523);
   color: rgb(242, 64, 33);
+}
+
+@media (min-width: 768px) {
+  .nav {
+    display: flex;
+    position: static;
+    height: auto;
+    width: auto;
+    /* background-color: transparent; */
+  }
+
+  .open,
+  .exit {
+    display: none;
+  }
 }
