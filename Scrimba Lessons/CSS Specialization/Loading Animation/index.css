@@ -1,9 +1,37 @@
 :root {
-    --color-light: lightgray;
-    --color-dark: darkgray;
+  --color-light: lightgray;
+  --color-dark: darkgray;
 }
 
-html, body {
-    margin: 0;
-    padding: 0;
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 1rem;
+}
+
+.circle {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--color-dark);
+  border-radius: 50%;
+  animation: grow-clr 2s ease-in-out infinite alternate;
+}
+
+@keyframes grow-clr {
+  0% {
+    transform: scale(1);
+    background: var(--color-dark);
+  }
+  100% {
+    transform: scale(1.2);
+    background: var(--color-light);
+  }
 }
