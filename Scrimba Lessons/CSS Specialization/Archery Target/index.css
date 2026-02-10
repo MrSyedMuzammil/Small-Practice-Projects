@@ -3,10 +3,55 @@
   --blue: #2892f9;
   --red: #fb2f27;
   --yellow: #fdfe29;
+  --ring-thickness: 50px;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 html,
 body {
   margin: 0;
   padding: 0;
+}
+
+.rings {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.ring {
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--ring-thickness);
+}
+
+.ring-1 {
+  width: 400px;
+  height: 400px;
+  background-color: var(--black);
+}
+
+.ring-2,
+.ring-3,
+.bullseye {
+  width: 100%;
+  height: 100%;
+}
+
+.ring-2 {
+  background-color: var(--blue);
+}
+
+.ring-3 {
+  background-color: var(--red);
+}
+
+.bullseye {
+  background-color: var(--yellow);
 }
