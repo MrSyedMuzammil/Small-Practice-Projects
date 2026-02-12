@@ -10,3 +10,40 @@ html, body {
     --blue: #002495;
     --flag-height: 150px;
 }
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #dcdcdc;
+    
+
+}
+
+.flag-france {
+    height: var(--flag-height);
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background: red;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2)
+}
+
+.stripe {
+    
+}
+
+.blue {
+    background: var(--blue);
+    widows: 1fr;
+}
+
+.white {
+    background: var(--white)
+}
+
+.red {
+    background: var(--red);
+}
+
+.
