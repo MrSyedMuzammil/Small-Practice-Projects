@@ -1,11 +1,41 @@
-html, body {
-    margin: 0;
-    padding: 0;
+html,
+body {
+  margin: 0;
+  padding: 0;
 }
 
 :root {
-    --black: #000000;
-    --red: #DE0002;
-    --yellow: #FFCE00;
-    --flag-height: 150px;
+  --black: #000000;
+  --red: #de0002;
+  --yellow: #ffce00;
+  --flag-height: 150px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+}
+
+.flag-germany {
+  width: calc(var(--flag-height) * 5 / 3);
+  height: var(--flag-height);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  background: red;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.black {
+  background: var(--black);
+}
+
+.red {
+  background: var(--red);
+}
+
+.yellow {
+  background: var(--yellow);
 }
