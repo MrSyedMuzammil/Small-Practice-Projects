@@ -1,0 +1,51 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: black;
+}
+
+:root {
+  --orange: #e15307;
+  --white: #ffffff;
+  --green: #10af2a;
+  --flag-height: 200px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.flag-niger {
+  height: var(--flag-height);
+  width: calc(var(--flag-height) * 7 / 6);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.orange {
+  background-color: var(--orange);
+}
+
+.white {
+  background-color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.green {
+  background-color: var(--green);
+}
+
+.circle {
+  height: calc(var(--flag-height) / 3 * 0.85);
+  width: calc(var(--flag-height) / 3 * 0.85);
+  background-color: var(--orange);
+  border-radius: 50%;
+}
