@@ -1,10 +1,48 @@
-html, body {
-    margin: 0;
-    padding: 0;
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1744fb;
 }
 
 :root {
-    --toggle-switch-bg: #232428;
-    --toggle-border: #232428;
-    --toggle-bg: #fff;
+  --toggle-switch-bg: #232428;
+  --toggle-border: #232428;
+  --toggle-bg: #fff;
+}
+
+.toggle-wrap {
+  position: relative;
+  width: 120px;
+  height: 50px;
+  background: var(--toggle-bg);
+  border: 3px solid var(--toggle-border);
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.toggle-input {
+  display: none;
+}
+
+.toggle-switch {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 44px;
+  height: 44px;
+  background: var(--toggle-switch-bg);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.toggle-input:checked ~ .toggle-switch {
+  left: 73px;
 }
