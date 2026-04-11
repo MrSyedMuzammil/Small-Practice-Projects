@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --card-width: 300px;
+  --card-height: 500px;
+  --card-radius: 12px;
+  --card-bg: #fff;
+  --card-border: #111;
+  --card-padding: 16px;
+  --suit-color: #111;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #f7f7f7;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  color: var(--suit-color);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: none; /* override old border if present */
+  border-radius: var(--card-radius);
+}
+
+.card {
+  width: var(--card-width);
+  height: var(--card-height);
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  border: 2px solid var(--card-border);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "top"
+    "center"
+    "bottom";
+  padding: var(--card-padding);
+  overflow: hidden;
+}
+
+/* top-left corner stack */
+.top {
+  grid-area: top;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.top > div:first-child {
+  font-size: 18px;
+  font-weight: 700;
+}
+.top > div:last-child {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* large centered suit */
+.center {
+  grid-area: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 120px;
+  line-height: 1;
+}
+
+/* bottom-right corner, flipped */
+.bottom {
+  grid-area: bottom;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 4px;
+}
+.bottom > * {
+  transform: rotate(180deg);
+  display: block;
+}
+.bottom > :first-child {
+  font-size: 18px;
+  font-weight: 700;
+}
+.bottom > :last-child {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* small responsive tweak */
+@media (max-width: 380px) {
+  :root {
+    --card-width: calc(100vw - 32px);
+  }
+  .center {
+    font-size: clamp(48px, 18vw, 120px);
+  }
+}
