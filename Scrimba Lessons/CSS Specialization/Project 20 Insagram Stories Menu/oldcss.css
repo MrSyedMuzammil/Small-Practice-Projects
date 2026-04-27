@@ -1,0 +1,46 @@
+/* 
+.stories-menu {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+  gap: 5rem;
+  list-style: none;
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+.img-wrapper {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  border: 10px solid yellow;
+  padding: 1rem;
+}
+
+.img {
+  height: 100%;
+  border-radius: 50%;
+}
+
+.story {
+}
+
+.new img {
+  background: linear-gradient(
+    45deg,
+    var(--grad1),
+    var(--grad2),
+    var(--grad3),
+    var(--grad4),
+    var(--grad5)
+  );
+}
+
+.viewed img {
+  border: 10px solid var(--viewed);
+}
+
+.live {
+} */
