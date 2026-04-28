@@ -1,0 +1,56 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --progressbar-bg: lightgrey;
+  --start: red;
+  --middle: blue;
+  --finish: green;
+}
+
+.container {
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.progress-bar {
+  width: 600px;
+  height: 100px;
+  background-color: var(--progressbar-bg);
+  border-radius: 3rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.progress-status {
+  position: absolute;
+  animation-name: fill;
+  animation-duration: 3s;
+  animation-delay: 1s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fill {
+  0% {
+    width: 10%;
+    background-color: var(--start);
+  }
+
+  50% {
+    background-color: var(--middle);
+  }
+
+  100% {
+    width: 100%;
+    background-color: var(--finish);
+  }
+}
